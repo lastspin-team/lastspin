@@ -42,7 +42,7 @@ export default function WheelPage({ data, setData }) {
     const segment = 360 / PRIZES.length;
     setSpinning(true);
     setResult("Удачи! Колесо вращается…");
-    setRotation((r) => r + 360 * 6 + (360 - (index + 0.5) * segment));
+    setRotation((r) => r - (r % 360) + 360 * 6 + (360 - (index + 0.5) * segment));
 
     timer.current = setTimeout(() => {
       const prize = PRIZES[index];
