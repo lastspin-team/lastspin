@@ -1,5 +1,5 @@
 import { Fragment, useEffect, useRef, useState } from "react";
-import { DEMO_CODES, PRIZES, PRIZE_STRIP, wordTurns } from "../data";
+import { DEMO_CODES, PRIZES, wordTurns } from "../data";
 
 const SPIN_MS = 4300;
 
@@ -130,12 +130,6 @@ export default function WheelPage({ data, setData }) {
           <div className="prize-legend"><span>🏷️ Скидки</span><span>🍕 Бесплатная пицца</span><span>🎡 Ещё шанс</span></div>
         </section>
       </div>
-
-      <section className="prize-strip">
-        {PRIZE_STRIP.map((p) => (
-          <div key={p.n}><span>{p.n}</span><b>{p.title}</b><small>{p.text}</small></div>
-        ))}
-      </section>
     </section>
   );
 }
